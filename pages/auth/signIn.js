@@ -51,15 +51,14 @@ class SignIn extends Base {
         await this.driver.findElement(this.BookBtn).click();
     }
 
-    async selectShortBy(index = 3) {
+    async selectShortBy() {
         await this.waiteForElement(this.ShortBy);
 
         await this.driver.wait(async () => {
             try {
                 const book = await this.driver.findElement(this.ShortBy);
-                await this.driver.wait(until.elementIsVisible(book), 5000);
                 const options = new Select(book);
-                await options.selectByIndex(index);
+                await options.selectByIndex(3);
                 return true;
             } catch (err) {
                 if (err.name === 'StaleElementReferenceError') {
@@ -70,15 +69,14 @@ class SignIn extends Base {
         }, 10000, 'Could not select sort option due to stale element');
     }
 
-    async pageSizeSelect(index = 0) {
+    async pageSizeSelect() {
         await this.waiteForElement(this.pageSize);
 
         await this.driver.wait(async () => {
             try {
                 const size = await this.driver.findElement(this.pageSize);
-                await this.driver.wait(until.elementIsVisible(size), 5000);
                 const pg = new Select(size);
-                await pg.selectByIndex(index);
+                await pg.selectByIndex(2);
                 return true;
             } catch (err) {
                 if (err.name === 'StaleElementReferenceError') {

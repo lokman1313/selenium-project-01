@@ -1,0 +1,3 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","23209","shuld be successfully signUp with velaid credentials","signUp test","2026-12-08","broken","2026-12-08","","","",""
+"","11725","shuld be successfully login with velaid credentials","sign in test","2026-12-08","passed","2026-12-08","","","",""
